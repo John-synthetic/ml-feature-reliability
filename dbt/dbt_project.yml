@@ -1,0 +1,11 @@
+name: htb_ml_features
+version: 1.0.0
+config-version: 2
+profile: htb_ml_features
+model-paths: ["models"]
+
+models:
+  htb_ml_features:
+    features:
+      +materialized: incremental
+      +incremental_strategy: merge

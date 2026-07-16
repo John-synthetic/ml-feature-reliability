@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: user_engagement_features
+    description: Point-in-time user engagement features for training and online serving.
+    columns:
+      - name: user_id
+        tests: [not_null]
+      - name: feature_timestamp
+        tests: [not_null]
+      - name: completion_rate_7d
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: "between 0 and 1"
+      - name: failed_flag_rate_7d
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: "between 0 and 1"
+      - name: feature_definition_version
+        tests:
+          - accepted_values:
+              values: ["engagement_v1"]

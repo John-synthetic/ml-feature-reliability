@@ -1,0 +1,9 @@
+user_id,completion_rate_7d,failed_flag_rate_7d,days_since_last_activity
+u-1,0.80,0.05,1
+u-2,0.70,0.10,2
+u-3,0.55,0.20,3
+u-4,0.90,0.02,1
+u-5,0.60,0.15,5
+u-6,0.75,0.08,2
+u-7,0.50,0.25,7
+u-8,0.85,0.05,1
